@@ -1,0 +1,4 @@
+# Native build policy only; this is a single-package app.
+allowBuilds:
+  '@biomejs/biome': true
+  esbuild: true
