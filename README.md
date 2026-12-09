@@ -28,6 +28,10 @@ Modelens makes that context visible. Explore the models around a feature, organi
 
 Modelens reads source locally without database credentials, a MongoDB connection, or backend execution.
 
+## Browser demo
+
+The [standalone browser demo](demo/) runs the Modelens interface with a fictional commerce backend. The folder is ready to deploy as static assets.
+
 ## Quick start
 
 Requires Node.js 22.13+ and pnpm 11.25+.

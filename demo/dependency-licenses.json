@@ -1,0 +1,134 @@
+[
+  {
+    "name": "@babel/helpers",
+    "version": "7.29.13",
+    "license": "MIT",
+    "source": "https://github.com/babel/babel.git"
+  },
+  {
+    "name": "@xyflow/react",
+    "version": "12.3.6",
+    "license": "MIT",
+    "source": "https://github.com/xyflow/xyflow.git"
+  },
+  {
+    "name": "@xyflow/system",
+    "version": "0.0.47",
+    "license": "MIT",
+    "source": "https://github.com/xyflow/xyflow.git"
+  },
+  {
+    "name": "classcat",
+    "version": "5.0.5",
+    "license": "MIT",
+    "source": "jorgebucaran/classcat"
+  },
+  {
+    "name": "d3-color",
+    "version": "3.1.1",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-color.git"
+  },
+  {
+    "name": "d3-dispatch",
+    "version": "3.0.2",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-dispatch.git"
+  },
+  {
+    "name": "d3-drag",
+    "version": "3.0.1",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-drag.git"
+  },
+  {
+    "name": "d3-ease",
+    "version": "3.0.2",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/d3/d3-ease.git"
+  },
+  {
+    "name": "d3-interpolate",
+    "version": "3.0.2",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-interpolate.git"
+  },
+  {
+    "name": "d3-selection",
+    "version": "3.0.1",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-selection.git"
+  },
+  {
+    "name": "d3-timer",
+    "version": "3.0.2",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-timer.git"
+  },
+  {
+    "name": "d3-transition",
+    "version": "3.0.2",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-transition.git"
+  },
+  {
+    "name": "d3-zoom",
+    "version": "3.0.1",
+    "license": "ISC",
+    "source": "https://github.com/d3/d3-zoom.git"
+  },
+  {
+    "name": "elkjs",
+    "version": "0.12.0",
+    "license": "EPL-2.0 OR GPL-3.0-or-later",
+    "source": "https://github.com/kieler/elkjs.git"
+  },
+  {
+    "name": "react",
+    "version": "18.3.1",
+    "license": "MIT",
+    "source": "https://github.com/facebook/react.git"
+  },
+  {
+    "name": "react-dom",
+    "version": "18.3.1",
+    "license": "MIT",
+    "source": "https://github.com/facebook/react.git"
+  },
+  {
+    "name": "scheduler",
+    "version": "0.23.2",
+    "license": "MIT",
+    "source": "https://github.com/facebook/react.git"
+  },
+  {
+    "name": "tailwindcss",
+    "version": "4.3.4",
+    "license": "MIT",
+    "source": "https://github.com/tailwindlabs/tailwindcss.git"
+  },
+  {
+    "name": "use-sync-external-store",
+    "version": "1.7.0",
+    "license": "MIT",
+    "source": "https://github.com/react/react.git"
+  },
+  {
+    "name": "vite",
+    "version": "5.4.11",
+    "license": "MIT",
+    "source": "git+https://github.com/vitejs/vite.git"
+  },
+  {
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "source": "git+https://github.com/colinhacks/zod.git"
+  },
+  {
+    "name": "zustand",
+    "version": "4.5.7",
+    "license": "MIT",
+    "source": "git+https://github.com/pmndrs/zustand.git"
+  }
+]
