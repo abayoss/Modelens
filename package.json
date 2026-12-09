@@ -3,7 +3,7 @@
   "version": "0.2.1",
   "private": true,
   "type": "module",
-  "description": "See how your data connects. A local Mongoose model and relationship explorer.",
+  "description": "Local Mongoose schema visualizer and MongoDB model explorer. Understand data architecture when building with coding agents.",
   "license": "MIT",
   "packageManager": "pnpm@11.25.0",
   "engines": {

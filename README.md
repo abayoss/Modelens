@@ -1,18 +1,40 @@
-# Modelens
+# Modelens — Mongoose schema visualizer
 
-**See how your data connects.**
+**Understand the data architecture behind the code your agents write.**
 
-![Modelens exploring a fictional commerce backend](docs/images/modelens-preview.png)
+Modelens is a local **Mongoose schema visualizer and MongoDB model explorer** for developers building with coding agents. Turn JavaScript and TypeScript model definitions into an interactive map of collections, fields, and relationships.
 
-*Demo with realistic synthetic models; no production data.*
+![Modelens Mongoose schema visualizer showing orders, customers, payments, and relationships](docs/images/modelens-preview.png)
 
-A local visual explorer for Mongoose models. Navigate collections, inspect reference fields and relationships, and organize a large backend into focused, shareable views. Modelens reads your source files without connecting to your database or running your backend.
+## Why data architecture matters when coding with agents
 
-## Run
+An agent can work on one feature while its data dependencies span the backend. A new reference, an embedded schema, or a change in model ownership can affect more than the file being edited. Understanding those connections helps you give the agent a better plan and review its work in context.
 
-Requires Node.js 22.12+ and pnpm 11.25+.
+Modelens makes that context visible. Explore the models around a feature, organize the backend into domains, and inspect the relationships before deciding what to change. After an agent updates your models, restart Modelens to review the resulting architecture.
+
+## Use Modelens in your agent workflow
+
+1. **Map the feature before prompting.** Find the relevant collections, inspect their fields, and follow their references.
+2. **Give the agent specific context.** Use the model names, source paths, and relationships you inspected to write a more precise task. Export a focused SVG for architecture discussions.
+3. **Review the result across models.** Restart the explorer after code changes, inspect the affected neighbourhood, and check unresolved references alongside the code diff and tests.
+
+## What you can explore
+
+- **Interactive schema diagrams** from Mongoose model source in JavaScript and TypeScript.
+- **Collection relationships** derived from `ref` fields, with source and target details.
+- **Nested domain groups** to make large backends easier to navigate.
+- **Focused neighbourhoods** around a collection, with optional external references, embedded schemas, and enums.
+- **SVG exports** for documentation, planning, and review.
+
+Modelens reads source locally without database credentials, a MongoDB connection, or backend execution.
+
+## Quick start
+
+Requires Node.js 22.13+ and pnpm 11.25+.
 
 ```sh
+git clone https://github.com/abayoss/Modelens.git
+cd Modelens
 pnpm install
 pnpm dev -- --root /path/to/backend
 ```
@@ -75,12 +97,11 @@ src/
 tests/        Retained Mongoose/core checks
 ```
 
-SVG export lives with the canvas. There is no separate rendering package, parser plugin system, snapshot/drift workflow or package-release setup.
+SVG export lives with the canvas.
 
-## Parser limits
+## Mongoose parser limits
 
 This is an application-schema diagram: Mongoose refs are conventions, not database-enforced foreign keys. Imported/computed schema fragments cannot always be resolved statically. Nested definitions are simplified; unresolved refs remain clearly labelled cards. Custom fragments that cannot be interpreted retain their raw type and display an unknown normalized type. No model files are rewritten by the explorer; only `.modelens` configuration/layout files can be saved through the local app.
-
 
 ## Thanks and acknowledgments
 
