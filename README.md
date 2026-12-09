@@ -4,6 +4,8 @@
 
 Modelens is a local **Mongoose schema visualizer and MongoDB model explorer** for developers building with coding agents. Turn JavaScript and TypeScript model definitions into an interactive map of collections, fields, and relationships.
 
+**[Try the live demo →](https://modelens.abayoss.workers.dev)**
+
 ![Modelens Mongoose schema visualizer showing orders, customers, payments, and relationships](docs/images/modelens-preview.png)
 
 ## Why data architecture matters when coding with agents
@@ -30,7 +32,7 @@ Modelens reads source locally without database credentials, a MongoDB connection
 
 ## Browser demo
 
-The [standalone browser demo](demo/) runs the Modelens interface with a fictional commerce backend. The folder is ready to deploy as static assets.
+[Open the live demo](https://modelens.abayoss.workers.dev) to explore the interface in your browser. The [demo source](demo/) is included in this repository.
 
 ## Quick start
 
